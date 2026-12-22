@@ -97,7 +97,7 @@ input.ed{font:inherit;font-size:14px;width:7em;min-height:34px;padding:2px 6px;t
 </style>
 <style>
 .per select{font:inherit;font-size:16px;font-weight:700;min-height:44px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:999px;cursor:pointer}
-.per select{padding:0 18px}.per select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.per select{-webkit-appearance:none;appearance:none;padding:0 48px 0 20px}.pick.per{display:inline-flex;position:relative}.pick.per[hidden]{display:none}.pick::after{content:"";position:absolute;right:22px;top:50%;width:7px;height:7px;border:solid var(--ink);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg);pointer-events:none}.per select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .per[hidden],.tab[hidden]{display:none}
 .pick{display:flex;gap:6px;margin:12px 0 8px}
 .wrap table{font-size:13px;min-width:0}.wrap th,.wrap td{padding:8px 3px}.wrap th{white-space:normal;font-size:12px}.wrap th button{padding:2px 0}
